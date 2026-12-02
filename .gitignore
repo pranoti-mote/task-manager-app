@@ -1,0 +1,14 @@
+# Dependencies & build output
+/backend/vendor/
+/frontend/node_modules/
+/frontend/dist/
+
+# Environment secrets (keep .env.example)
+/backend/.env
+/frontend/.env
+
+# Logs, caches & OS files
+/backend/storage/logs/*.log
+/backend/bootstrap/cache/*.php
+.DS_Store
+Thumbs.db
